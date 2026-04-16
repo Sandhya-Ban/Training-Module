@@ -595,7 +595,7 @@ export default function Page() {
 
   <button
     onClick={() => toggleDone(cur)}
-    className="px-4 py-2 h-fit self-start lg:self-center rounded-lg bg-[#FFD700] hover:bg-[#e6c200] text-black font-semibold text-xs shadow-md transition-all duration-300 hover:scale-105"
+    className="px-4 py-2 h-fit self-start lg:self-center rounded-lg bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold hover:scale-105 hover:shadow-xl transition"
   >
     {done.includes(cur) ? "✓ Done" : "Complete"}
   </button>
